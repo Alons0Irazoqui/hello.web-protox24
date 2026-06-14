@@ -1,0 +1,335 @@
+/* ============================================================
+   PROTAX24 group — Estilos Personalizados
+   Complementa Tailwind CSS con estilos propios y animaciones
+   ============================================================ */
+
+/* ---------- Variables de Diseño ---------- */
+:root {
+  --gold:        #1a1f2e;
+  --gold-hover:  #0d1117;
+  --gold-light:  #2d3548;
+  --dark:        #0c1118;
+  --accent:      #1a1f2e;
+  --accent-mid:  #2d3548;
+  --silver:      #8a8fa8;
+  --gray-bg:     #f5f6f8;
+  --font-main:   'Inter', sans-serif;
+}
+
+/* ---------- Reset y Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-main);
+  color: #1f2937;
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ---------- Header con scroll effect ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  transition: box-shadow 0.3s ease;
+}
+.site-header.scrolled {
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* ---------- Tarjetas Metálicas Plateadas ---------- */
+.silver-card {
+  background: linear-gradient(135deg, #ffffff 0%, #e8e8e8 45%, #cccccc 100%);
+  border: 1px solid #b8b8b8;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 0 10px rgba(255, 255, 255, 0.6),
+    0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.35s ease;
+}
+.silver-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    inset 0 0 15px rgba(255, 255, 255, 0.9),
+    0 20px 35px rgba(0, 0, 0, 0.14);
+}
+
+/* ---------- Botón Oscuro (antes dorado) ---------- */
+.btn-gold {
+  background: linear-gradient(135deg, #2d3548 0%, #0d1117 100%);
+  box-shadow: 0 4px 15px rgba(13, 17, 23, 0.45),
+              inset 0 1px 0 rgba(255,255,255,0.08);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.08);
+  cursor: pointer;
+}
+.btn-gold:hover {
+  background: linear-gradient(135deg, #3a4260 0%, #111827 100%);
+  box-shadow: 0 8px 24px rgba(13, 17, 23, 0.55),
+              inset 0 1px 0 rgba(255,255,255,0.12);
+  transform: translateY(-2px);
+}
+.btn-gold:active {
+  transform: translateY(0);
+}
+
+/* ---------- Hero Section ---------- */
+.hero-section {
+  background: linear-gradient(160deg, #f0f2f5 0%, #e8eaed 100%);
+  position: relative;
+  overflow: hidden;
+}
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(26,31,46,0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero-section::after {
+  content: '';
+  position: absolute;
+  bottom: -60px;
+  left: -60px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(13,17,23,0.06) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ---------- Imagen Hero (parallax container) ---------- */
+.hero-img-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+.hero-img-wrap img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  will-change: transform;
+}
+.hero-img-glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(26,31,46,0.18) 0%, transparent 60%);
+  border-radius: 0.75rem;
+  pointer-events: none;
+}
+
+/* ---------- Sección Beneficios (Iconos) ---------- */
+.benefit-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  border: 1px solid #d0d0d0;
+  margin: 0 auto 1rem;
+  font-size: 1.75rem;
+  color: #555;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+.benefit-item:hover .benefit-icon {
+  background: linear-gradient(135deg, #2d3548 0%, #0d1117 100%);
+  color: #ffffff;
+  transform: scale(1.1);
+  border-color: #1a1f2e;
+}
+
+/* ---------- Sección Logística ---------- */
+.logistics-box {
+  background: linear-gradient(135deg, #0d1117 0%, #1a1f2e 100%);
+  border-radius: 1rem;
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.logistics-item {
+  border-left: 3px solid #3a4260;
+  padding-left: 1.25rem;
+}
+
+/* ---------- Formulario de Contacto ---------- */
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-family: var(--font-main);
+  color: #374151;
+  background: #fafafa;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  outline: none;
+}
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: #1a1f2e;
+  box-shadow: 0 0 0 3px rgba(26, 31, 46, 0.12);
+  background: #ffffff;
+}
+.contact-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+/* ---------- Mapa Embed ---------- */
+.map-container {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+  border: 1px solid #e0e0e0;
+}
+.map-container iframe {
+  display: block;
+  width: 100%;
+  height: 320px;
+  border: none;
+}
+
+/* ---------- WhatsApp Botón Flotante ---------- */
+.whatsapp-fab {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.whatsapp-fab a.wa-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #25d366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 4px 18px rgba(37, 211, 102, 0.45);
+  animation: waPulse 2.2s ease-in-out infinite;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.whatsapp-fab a.wa-btn:hover {
+  background: #1da851;
+  transform: scale(1.08);
+  animation-play-state: paused;
+}
+.whatsapp-fab .wa-label {
+  background: #ffffff;
+  color: #374151;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+  white-space: nowrap;
+  display: none;
+}
+@media (min-width: 640px) {
+  .whatsapp-fab .wa-label { display: block; }
+}
+
+/* Animación de pulso WhatsApp */
+@keyframes waPulse {
+  0%, 100% {
+    box-shadow: 0 4px 18px rgba(37, 211, 102, 0.45), 0 0 0 0 rgba(37, 211, 102, 0.55);
+  }
+  50% {
+    box-shadow: 0 4px 18px rgba(37, 211, 102, 0.45), 0 0 0 12px rgba(37, 211, 102, 0);
+  }
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: linear-gradient(135deg, #0d1117 0%, #1a1f2e 100%);
+}
+.footer-logo-icon {
+  font-size: 2rem;
+  color: #8a8fa8;
+}
+.footer-divider {
+  border-color: rgba(255,255,255,0.08);
+}
+
+/* ---------- Clases de Animación (estado inicial para Anime.js) ---------- */
+.anim-fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+.anim-fade-in {
+  opacity: 0;
+}
+.anim-scale-in {
+  opacity: 0;
+  transform: scale(0.92);
+}
+/* Al ser animadas por JS, se agrega .is-visible */
+.anim-fade-up.is-visible,
+.anim-fade-in.is-visible,
+.anim-scale-in.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Sección Divider Decorativo ---------- */
+.section-label {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+.section-title {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+}
+.gold-underline {
+  width: 48px;
+  height: 3px;
+  background: linear-gradient(90deg, #1a1f2e 0%, #3a4260 100%);
+  border-radius: 2px;
+  margin-top: 0.75rem;
+}
+
+/* ---------- Responsive Helpers ---------- */
+.hero-img-wrap {
+  width: 100%;
+  display: block;
+}
+.hero-img-wrap img {
+  height: 220px;
+  width: 100%;
+}
+@media (min-width: 640px) {
+  .hero-img-wrap img { height: 280px; }
+}
+@media (min-width: 768px) {
+  .hero-img-wrap img { height: 340px; }
+}
+@media (min-width: 1024px) {
+  .hero-img-wrap img { height: 400px; }
+}
+@media (min-width: 1280px) {
+  .hero-img-wrap img { height: 460px; }
+}

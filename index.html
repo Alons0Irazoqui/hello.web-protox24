@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ═══ SEO TÉCNICO ═══ -->
+  <title>PROTAX24 group | Soluciones Contables y Fiscales Estratégicas</title>
+  <meta name="description" content="PROTAX24 group ofrece servicios de contabilidad mensual, asesoría fiscal, revisión fiscal y auditoría externa. Potencia tu empresa con soluciones contables de confianza.">
+  <meta name="keywords" content="contabilidad empresarial, asesoría fiscal, auditoría externa, revisión fiscal, contabilidad mensual, PROTAX24, soluciones contables, impuestos, outsourcing contable">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="PROTAX24 group">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://protax24.com/">
+  <meta property="og:title"       content="PROTAX24 group | Soluciones Contables y Fiscales">
+  <meta property="og:description" content="Servicios de contabilidad, asesoría fiscal y auditoría externa. Potencia el crecimiento de tu empresa con PROTAX24 group.">
+  <meta property="og:image"       content="https://protax24.com/og-image.jpg">
+  <meta name="twitter:card"       content="summary_large_image">
+
+  <!-- ═══ RECURSOS EXTERNOS ═══ -->
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Anime.js v3 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+
+  <!-- ═══ TAILWIND CONFIG ═══ -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              gold:     '#1a1f2e',
+              goldHov:  '#0d1117',
+              dark:     '#0d1117',
+              gray:     '#f5f6f8',
+              accent:   '#2d3548',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- ═══ ESTILOS PERSONALIZADOS ═══ -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans text-gray-800 bg-white">
+
+  <!-- ══════════════════════════════════════════
+       HEADER
+  ══════════════════════════════════════════ -->
+  <header class="site-header w-full py-4 px-6 md:px-12 flex items-center justify-between">
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="logo_protox24.png"
+           alt="PROTAX24 group — Soluciones estratégicas contables"
+           class="h-14 md:h-16 w-auto object-contain">
+    </div>
+
+    <!-- Nav opcional (escritorio) -->
+    <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-600" aria-label="Navegación principal">
+      <a href="#servicios"  class="hover:text-brand-accent transition-colors">Servicios</a>
+      <a href="#beneficios" class="hover:text-brand-accent transition-colors">Beneficios</a>
+      <a href="#contacto"   class="hover:text-brand-accent transition-colors">Contacto</a>
+      <a href="#contacto"   class="btn-gold text-white text-xs py-2.5 px-6 rounded-md uppercase tracking-wide">
+        Cotizar proyecto
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         HERO SECTION
+    ══════════════════════════════════════════ -->
+    <section class="hero-section" aria-label="Inicio">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-28 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+        <!-- Contenido de texto -->
+        <div class="relative z-10">
+          <span class="hero-label section-label opacity-0">Soluciones Contables &amp; Fiscales</span>
+          <h1 class="hero-title section-title mt-2 mb-6 uppercase opacity-0">
+            Potencia tu crecimiento<br>
+            <span class="text-brand-gold">empresarial</span>
+          </h1>
+          <p class="hero-subtitle text-base md:text-lg text-gray-600 mb-10 max-w-md leading-relaxed opacity-0">
+            Gestionamos tus obligaciones contables y fiscales con precisión, respaldo profesional y estrategia orientada a resultados. Tu empresa, nuestra prioridad.
+          </p>
+          <div class="flex flex-wrap gap-4 hero-cta opacity-0">
+            <a href="#contacto" class="btn-gold text-white font-bold py-4 px-8 rounded-md uppercase tracking-wide text-sm inline-block">
+              Cotizar mi proyecto
+            </a>
+            <a href="#servicios" class="border border-gray-300 text-gray-700 font-semibold py-4 px-8 rounded-md uppercase tracking-wide text-sm hover:border-brand-gold hover:text-brand-accent transition-colors inline-block">
+              Ver servicios
+            </a>
+          </div>
+
+          <!-- Estadísticas rápidas -->
+          <div class="flex gap-8 mt-12">
+            <div>
+              <p class="text-3xl font-black text-brand-dark"><span data-count="12">0</span>+</p>
+              <p class="text-xs text-gray-500 uppercase tracking-widest">Años de experiencia</p>
+            </div>
+            <div class="border-l border-gray-200 pl-8">
+              <p class="text-3xl font-black text-brand-dark"><span data-count="350">0</span>+</p>
+              <p class="text-xs text-gray-500 uppercase tracking-widest">Clientes activos</p>
+            </div>
+            <div class="border-l border-gray-200 pl-8">
+              <p class="text-3xl font-black text-brand-dark"><span data-count="98">0</span>%</p>
+              <p class="text-xs text-gray-500 uppercase tracking-widest">Satisfacción</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Imagen Hero con efecto parallax -->
+        <div class="hero-img-wrap shadow-2xl opacity-0">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+               alt="Equipo de profesionales contables en reunión estratégica"
+               loading="eager">
+          <div class="hero-img-glow"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         BENEFICIOS
+    ══════════════════════════════════════════ -->
+    <section id="beneficios" class="benefits-section py-20 bg-white border-y border-gray-100" aria-label="Por qué elegirnos">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <div class="text-center mb-14 section-anim-title">
+          <span class="section-label">Ventajas competitivas</span>
+          <h2 class="section-title mt-1">¿Por qué elegir <span class="text-brand-gold">PROTAX24</span>?</h2>
+          <div class="gold-underline mx-auto mt-3"></div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-10 text-center">
+
+          <article class="benefit-item opacity-0">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-sm uppercase text-gray-800 leading-snug">Calidad<br>Certificada</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-relaxed">Procesos auditados y validados bajo estándares profesionales.</p>
+          </article>
+
+          <article class="benefit-item opacity-0">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-sm uppercase text-gray-800 leading-snug">Confianza<br>Total</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-relaxed">Confidencialidad absoluta y ética profesional en cada servicio.</p>
+          </article>
+
+          <article class="benefit-item opacity-0">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-headset" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-sm uppercase text-gray-800 leading-snug">Soporte<br>Personalizado</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-relaxed">Un asesor dedicado para tu empresa, sin intermediarios.</p>
+          </article>
+
+          <article class="benefit-item opacity-0">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-sm uppercase text-gray-800 leading-snug">Entrega<br>Puntual</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-relaxed">Cumplimiento de fechas fiscales sin retrasos ni multas.</p>
+          </article>
+
+          <article class="benefit-item opacity-0 md:col-start-2">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-sm uppercase text-gray-800 leading-snug">Estrategia<br>Fiscal</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-relaxed">Optimizamos legalmente tu carga impositiva para maximizar resultados.</p>
+          </article>
+
+          <article class="benefit-item opacity-0">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-sm uppercase text-gray-800 leading-snug">Trato<br>Profesional</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-relaxed">Más de 12 años construyendo relaciones de largo plazo.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SERVICIOS ESPECIALIZADOS
+    ══════════════════════════════════════════ -->
+    <section id="servicios" class="services-section py-20 md:py-28 bg-brand-gray" aria-label="Nuestros servicios">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center mb-16 section-anim-title">
+          <span class="section-label">Lo que hacemos</span>
+          <h2 class="section-title mt-1">Servicios <span class="text-brand-gold">Especializados</span></h2>
+          <div class="gold-underline mx-auto mt-3"></div>
+          <p class="text-sm text-gray-500 mt-4 max-w-xl mx-auto">
+            Cada servicio está diseñado para dar certeza, seguridad y crecimiento a tu empresa.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <!-- Tarjeta 1 -->
+          <article class="service-card silver-card rounded-2xl p-8 flex flex-col items-center text-center opacity-0">
+            <div class="text-gray-700 text-5xl mb-6">
+              <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-base mb-3 uppercase tracking-wide">Contabilidad<br>Mensual</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Gestión precisa y oportuna de tus registros financieros, con reporte mensual detallado para la toma de decisiones.</p>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="service-card silver-card rounded-2xl p-8 flex flex-col items-center text-center opacity-0">
+            <div class="text-gray-700 text-5xl mb-6 relative">
+              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+              <span class="absolute -top-3 -right-4 text-[0.6rem] font-bold bg-brand-dark text-white px-1.5 py-0.5 rounded">TAX</span>
+            </div>
+            <h3 class="font-bold text-base mb-3 uppercase tracking-wide">Asesoría<br>Fiscal</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Optimización legal de tus obligaciones impositivas con planificación estratégica para reducir la carga fiscal.</p>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="service-card silver-card rounded-2xl p-8 flex flex-col items-center text-center opacity-0">
+            <div class="text-gray-700 text-5xl mb-6 relative">
+              <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+              <span class="absolute -top-3 -right-4 text-[0.6rem] font-bold bg-brand-dark text-white px-1.5 py-0.5 rounded">TAX</span>
+            </div>
+            <h3 class="font-bold text-base mb-3 uppercase tracking-wide">Revisión<br>Fiscal</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Verificación independiente de tus estados impositivos para detectar contingencias y asegurar el cumplimiento.</p>
+          </article>
+
+          <!-- Tarjeta 4 -->
+          <article class="service-card silver-card rounded-2xl p-8 flex flex-col items-center text-center opacity-0">
+            <div class="text-gray-700 text-5xl mb-6">
+              <i class="fa-solid fa-file-invoice" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-bold text-base mb-3 uppercase tracking-wide">Auditoría<br>Externa</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Dictámenes independientes que dan certeza a tus estados financieros y credibilidad ante terceros.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         LOGÍSTICA Y OPERACIÓN
+    ══════════════════════════════════════════ -->
+    <section class="logistics-section py-20 bg-white" aria-label="Logística y operación">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <div class="text-center mb-14 section-anim-title">
+          <span class="section-label">Cómo trabajamos</span>
+          <h2 class="section-title mt-1">Servicios y <span class="text-brand-gold">Logística</span></h2>
+          <div class="gold-underline mx-auto mt-3"></div>
+        </div>
+
+        <div class="logistics-box p-10 md:p-14 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+          <div class="logistics-item opacity-0">
+            <div class="text-gray-300 text-3xl mb-4"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
+            <h3 class="font-bold text-white uppercase tracking-wide text-sm mb-2">Cobertura Nacional</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Atendemos empresas en toda la República Mexicana de manera presencial o remota, sin importar tu ubicación.</p>
+          </div>
+
+          <div class="logistics-item opacity-0">
+            <div class="text-gray-300 text-3xl mb-4"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+            <h3 class="font-bold text-white uppercase tracking-wide text-sm mb-2">Horarios de Atención</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Lunes a Viernes de 9:00 a 18:00 h.<br>Atención de urgencias vía WhatsApp en horario extendido.</p>
+          </div>
+
+          <div class="logistics-item opacity-0">
+            <div class="text-gray-300 text-3xl mb-4"><i class="fa-solid fa-video" aria-hidden="true"></i></div>
+            <h3 class="font-bold text-white uppercase tracking-wide text-sm mb-2">Modalidades de Atención</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">Citas presenciales en oficina, videollamadas por Zoom/Meet y atención telefónica personalizada.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         UBICACIÓN Y CONTACTO
+    ══════════════════════════════════════════ -->
+    <section id="contacto" class="contact-section py-20 bg-brand-gray" aria-label="Ubicación y contacto">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <div class="text-center mb-14 section-anim-title">
+          <span class="section-label">Estamos aquí para ti</span>
+          <h2 class="section-title mt-1">Ubicación y <span class="text-brand-gold">Contacto</span></h2>
+          <div class="gold-underline mx-auto mt-3"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+
+          <!-- Mapa -->
+          <div class="map-container opacity-0">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d240894.5590822673!2d-99.36630814882814!3d19.390519999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce0026db097507%3A0x54061076265ee841!2sCiudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1700000000000!5m2!1ses-419!2smx"
+              title="Ubicación PROTAX24 group — Ciudad de México"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+            <!-- Info de contacto debajo del mapa -->
+            <div class="bg-white p-6 rounded-b-xl border border-t-0 border-gray-200">
+              <div class="flex flex-col gap-3 text-sm text-gray-600">
+                <div class="flex items-center gap-3">
+                  <i class="fa-solid fa-location-dot text-brand-gold text-base w-5 text-center" aria-hidden="true"></i>
+                  <span>Ciudad de México, México</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <i class="fa-brands fa-whatsapp text-green-500 text-base w-5 text-center" aria-hidden="true"></i>
+                  <a href="https://wa.me/523333865259" target="_blank" rel="noopener noreferrer"
+                     class="font-semibold text-gray-800 hover:text-green-600 transition-colors">
+                    +52 33 3386 5259
+                  </a>
+                </div>
+                <div class="flex items-center gap-3">
+                  <i class="fa-solid fa-envelope text-brand-gold text-base w-5 text-center" aria-hidden="true"></i>
+                  <a href="mailto:contacto@protax24.com"
+                     class="hover:text-brand-accent transition-colors">
+                    contacto@protax24.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario -->
+          <div class="contact-form-wrap bg-white p-8 md:p-10 rounded-2xl shadow-lg border border-gray-100 opacity-0">
+            <h3 class="text-lg font-bold uppercase tracking-wide mb-1 text-gray-800">Solicita una consulta</h3>
+            <p class="text-sm text-gray-500 mb-7">Nuestro equipo te responderá en menos de 24 horas hábiles.</p>
+
+            <form action="#" method="POST" class="contact-form space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="nombre" class="sr-only">Nombre completo</label>
+                  <input type="text" id="nombre" name="nombre"
+                         placeholder="Nombre completo" required autocomplete="name">
+                </div>
+                <div>
+                  <label for="empresa" class="sr-only">Empresa</label>
+                  <input type="text" id="empresa" name="empresa"
+                         placeholder="Empresa" autocomplete="organization">
+                </div>
+              </div>
+              <div>
+                <label for="telefono" class="sr-only">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono"
+                       placeholder="Teléfono de contacto" required autocomplete="tel">
+              </div>
+              <div>
+                <label for="email" class="sr-only">Correo electrónico</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Correo electrónico" required autocomplete="email">
+              </div>
+              <div>
+                <label for="servicio" class="sr-only">Servicio de interés</label>
+                <select id="servicio" name="servicio">
+                  <option value="" disabled selected>Servicio de interés</option>
+                  <option value="contabilidad">Contabilidad Mensual</option>
+                  <option value="fiscal">Asesoría Fiscal</option>
+                  <option value="revision">Revisión Fiscal</option>
+                  <option value="auditoria">Auditoría Externa</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+              <div>
+                <label for="mensaje" class="sr-only">Mensaje</label>
+                <textarea id="mensaje" name="mensaje"
+                          placeholder="Cuéntanos brevemente sobre tu empresa y lo que necesitas..."></textarea>
+              </div>
+              <button type="submit" class="btn-gold w-full text-white font-bold py-3.5 rounded-lg uppercase tracking-wide text-sm mt-2 flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-green-400 text-lg" aria-hidden="true"></i>
+                Enviar por WhatsApp
+              </button>
+              <p class="text-xs text-gray-400 text-center mt-2">Al enviar, se abrirá WhatsApp con tu información lista para enviar.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         BANNER WHATSAPP
+    ══════════════════════════════════════════ -->
+    <section class="py-10 bg-white border-y border-gray-100" aria-label="Contacto WhatsApp">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <p class="text-sm text-gray-500 uppercase tracking-widest mb-3">¿Prefieres hablar directamente?</p>
+        <a href="https://wa.me/523333865259" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-3 text-xl md:text-2xl font-bold text-gray-800 hover:text-green-600 transition-colors">
+          <i class="fa-brands fa-whatsapp text-green-500 text-4xl" aria-hidden="true"></i>
+          +52 33 3386 5259
+        </a>
+        <p class="text-xs text-gray-400 mt-2">Lunes a Viernes · 9:00 – 18:00 h</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer py-12 text-center text-white" aria-label="Pie de página">
+    <div class="max-w-4xl mx-auto px-6">
+      <!-- Logo Footer -->
+      <div class="flex flex-col items-center justify-center mb-6">
+        <img src="logo_protox24.png"
+             alt="PROTAX24 group"
+             class="h-14 w-auto object-contain brightness-0 invert opacity-80">
+      </div>
+
+      <!-- Links rápidos -->
+      <nav class="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-gray-400 mb-8" aria-label="Links del footer">
+        <a href="#servicios"  class="hover:text-brand-accent transition-colors">Servicios</a>
+        <a href="#beneficios" class="hover:text-brand-accent transition-colors">Beneficios</a>
+        <a href="#contacto"   class="hover:text-brand-accent transition-colors">Contacto</a>
+        <a href="#"           class="hover:text-brand-accent transition-colors">Aviso de Privacidad</a>
+      </nav>
+
+      <hr class="footer-divider border mb-6">
+      <p class="text-xs text-gray-500">&copy; 2026 PROTAX24 group. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       BOTÓN FLOTANTE WHATSAPP (esquina inferior izquierda)
+  ══════════════════════════════════════════ -->
+  <div class="whatsapp-fab" role="complementary" aria-label="Chat por WhatsApp">
+    <a href="https://wa.me/523333865259" target="_blank" rel="noopener noreferrer"
+       class="wa-btn" aria-label="Abrir WhatsApp">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+    <span class="wa-label">Chatea con nosotros</span>
+  </div>
+
+  <!-- ═══ SCRIPTS ═══ -->
+  <script src="main.js" defer></script>
+
+</body>
+</html>
